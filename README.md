@@ -80,6 +80,10 @@ https://infosecwriteups.com/gemini-app-logical-lockscreen-bypass-9e7da290ea06
   *Data structures, sorting, graphs, shortest paths, and dynamic programming. Maintaining a public repository with LaTeX proofs and Python solutions.*
   [*Quiz & problem set solutions*](https://github.com/msalihberk/mit-6006-solutions)
 
+- 📐 **MIT 6.1200J: Mathematics for Computer Science** — [*MIT OpenCourseWare*](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/) **self-paced** ·  **In progress** <br>
+  *Proofs, induction, graph theory, number theory, counting, probability, and recurrences. Maintaining a public repository with LaTeX proofs and problem solutions.*
+  [*Problem set solutions*](https://github.com/msalihberk/mit-61200j-solutions)
+
 ---
 
 **Technical Focus Areas:**
